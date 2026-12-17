@@ -15,7 +15,7 @@
 #   # 誤操作の 1 トランザクション (GTID) だけを除いて、最新まで戻す
 #   mysql-pitr-restore.sh ... --exclude-gtids '3E11FA47-71CA-11E1-9E33-C80AA9429562:23'
 #
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 HegiKats. All rights reserved.
 
 set -Eeuo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

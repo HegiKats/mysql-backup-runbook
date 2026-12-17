@@ -11,7 +11,7 @@
 #
 # 使い方: mysql-binlog-backup.sh -c /etc/mysql-backup/backup.conf [--no-flush]
 #
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 HegiKats. All rights reserved.
 
 set -Eeuo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

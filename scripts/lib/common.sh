@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # mysql-backup-runbook の各スクリプトで共通に使う関数
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 HegiKats. All rights reserved.
 
 # 設定のデフォルト値 (設定ファイルで上書き)。使うのは各スクリプト側
 # shellcheck disable=SC2034

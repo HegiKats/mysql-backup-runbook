@@ -15,7 +15,7 @@
 # 使い方: bash tests/e2e-docker.sh
 #   Docker が必要。MYSQL_IMAGE (既定 mysql:8.4) と TOOL_IMAGE (既定 percona/percona-server:8.4) で版を変更できる
 #
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 HegiKats. All rights reserved.
 
 set -Eeuo pipefail
 cd "$(dirname "$0")/.."

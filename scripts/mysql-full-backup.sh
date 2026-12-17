@@ -10,7 +10,7 @@
 #
 # 使い方: mysql-full-backup.sh -c /etc/mysql-backup/backup.conf
 #
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 HegiKats. All rights reserved.
 
 set -Eeuo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

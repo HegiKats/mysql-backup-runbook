@@ -81,4 +81,6 @@ MySQL 公式の Docker イメージには `mysqlbinlog` が入っていないた
 
 ## ライセンス
 
-MIT License
+Copyright (c) 2026 HegiKats. All rights reserved.
+
+作品例として閲覧のみを目的に公開しています。許可なく使用・複製・改変・再配布することはできません。詳しくは [LICENSE](LICENSE) を参照してください。
