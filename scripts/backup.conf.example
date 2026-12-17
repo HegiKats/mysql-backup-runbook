@@ -1,0 +1,23 @@
+# mysql-backup-runbook の設定ファイル例
+# cp backup.conf.example /etc/mysql-backup/backup.conf して編集してください
+
+# 接続情報を書いたファイル (chmod 600)。中身の例:
+#   [client]
+#   user=backup
+#   password=********
+#   host=127.0.0.1
+#   port=3306
+MYSQL_DEFAULTS_FILE="/etc/mysql-backup/client.cnf"
+
+# バックアップの保存先 (DB とは別のディスク / ホストを推奨)
+BACKUP_DIR="/var/backups/mysql"
+
+# バックアップするデータベース (スペース区切り)。空ならシステム DB 以外すべて
+DATABASES=""
+
+# 保存期間 (日)。binlog はフルバックアップより長く残すこと
+FULL_RETENTION_DAYS="14"
+BINLOG_RETENTION_DAYS="15"
+
+# ログの出力先 (空なら標準エラーのみ)
+LOG_FILE="/var/log/mysql-backup.log"
